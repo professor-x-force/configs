@@ -228,6 +228,31 @@
       "typeGame": 1
     },
     {
+      "gameID": 444,
+      "prefabName": "data/prefabs/ico_ninetails_mtk",
+      "position": 1,
+      "type": 2,
+      "isEnable": true,
+      "typeGame": 1
+    },
+    {
+      "gameID": 445,
+      "prefabName": "data/prefabs/ico_kysi_mtk",
+      "position": 1,
+      "type": 2,
+      "isEnable": true,
+      "typeGame": 1
+    },
+    {
+      "gameID": 446,
+      "prefabName": "data/prefabs/ico_tangbong3d_mtk",
+      "position": 1,
+      "type": 2,
+      "isEnable": true,
+      "typeGame": 1,
+      "isLandscape": false
+    },
+    {
       "gameID": 15,
       "prefabName": "data/prefabs/ico_rongho",
       "position": 0,
